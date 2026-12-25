@@ -1,0 +1,35 @@
+{
+  "name": "flagproof",
+  "version": "0.1.0",
+  "description": "Review long command-line options in translated gettext PO and MO catalogs, offline.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "flagproof": "./cli.mjs"
+  },
+  "exports": "./flagproof.mjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "cli.mjs",
+    "flagproof.mjs",
+    "flagproof.html",
+    "sample.po",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test.mjs",
+    "build": "node build.mjs",
+    "check": "node build.mjs --check && node --test test.mjs"
+  },
+  "keywords": [
+    "gettext",
+    "localization",
+    "cli",
+    "i18n",
+    "translation",
+    "lint"
+  ]
+}

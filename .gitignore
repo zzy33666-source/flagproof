@@ -1,0 +1,5 @@
+node_modules/
+*.tgz
+review.json
+local-audit.json
+.DS_Store

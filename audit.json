@@ -1,0 +1,2395 @@
+{
+  "version": "0.1.0",
+  "totals": {
+    "files": 87,
+    "checked": 131094,
+    "withOptions": 14485,
+    "review": 107,
+    "systemDependent": 794,
+    "ambiguousPlural": 0,
+    "empty": 0
+  },
+  "catalogs": [
+    {
+      "project": "git",
+      "locale": "bg",
+      "sha256": "5bbd243eecac886c6b2083acbe818ecf2cd188730f8a244fb797b16f83e8f013",
+      "checked": 5892,
+      "withOptions": 559,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 58
+      },
+      "changes": [
+        {
+          "location": 396,
+          "form": null,
+          "kind": "missing",
+          "missing": [
+            "--exclude-standard",
+            "--no-exclude-standard"
+          ],
+          "added": []
+        },
+        {
+          "location": 1602,
+          "form": null,
+          "kind": "added",
+          "missing": [],
+          "added": [
+            "--rebase-merges"
+          ]
+        },
+        {
+          "location": 3348,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--mode"
+          ],
+          "added": [
+            "--diagnose"
+          ]
+        },
+        {
+          "location": 3367,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--points-at"
+          ],
+          "added": [
+            "--points"
+          ]
+        },
+        {
+          "location": 3380,
+          "form": null,
+          "kind": "missing",
+          "missing": [
+            "--ref-format"
+          ],
+          "added": []
+        },
+        {
+          "location": 5534,
+          "form": null,
+          "kind": "added",
+          "missing": [],
+          "added": [
+            "--object-format"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "git",
+      "locale": "ca",
+      "sha256": "cf0493bc23fa93cf45a5304ae63c494c9325274cfb96ae7ad3ac84bf9c1f7a04",
+      "checked": 5892,
+      "withOptions": 557,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 58
+      },
+      "changes": []
+    },
+    {
+      "project": "git",
+      "locale": "de",
+      "sha256": "456a723313ec4cee6ef6223628f70a37c69a39285628f5bfcac0c9af5688cbab",
+      "checked": 5892,
+      "withOptions": 557,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 58
+      },
+      "changes": [
+        {
+          "location": 397,
+          "form": null,
+          "kind": "missing",
+          "missing": [
+            "--no-track",
+            "--track"
+          ],
+          "added": []
+        }
+      ]
+    },
+    {
+      "project": "git",
+      "locale": "el",
+      "sha256": "ff0d9ada3dee636e711e48440d3c69823fdb932b008fc61551c34b783da4d1af",
+      "checked": 1052,
+      "withOptions": 144,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 4
+      },
+      "changes": []
+    },
+    {
+      "project": "git",
+      "locale": "es",
+      "sha256": "ca1be098d97bd200234b8c4343d00bf8af25077801d7926e7b98df5ee333e583",
+      "checked": 5591,
+      "withOptions": 497,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 41
+      },
+      "changes": [
+        {
+          "location": 3156,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--format"
+          ],
+          "added": [
+            "--formato"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "git",
+      "locale": "fr",
+      "sha256": "06ed4c87da440d5e66e1a27db533fb2071d8bf91000dad3160d6da17ed093ac3",
+      "checked": 5891,
+      "withOptions": 557,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 58
+      },
+      "changes": [
+        {
+          "location": 3384,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--branches"
+          ],
+          "added": [
+            "--brances"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "git",
+      "locale": "id",
+      "sha256": "651b9a5bbca39d79d492f1d76defa7efa6c3faeb561e1cd4b914781f52c54031",
+      "checked": 5891,
+      "withOptions": 557,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 58
+      },
+      "changes": [
+        {
+          "location": 3311,
+          "form": null,
+          "kind": "missing",
+          "missing": [
+            "--source"
+          ],
+          "added": []
+        },
+        {
+          "location": 3409,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--allow-empty",
+            "--no-separator"
+          ],
+          "added": [
+            "--alow-empty"
+          ]
+        },
+        {
+          "location": 3449,
+          "form": null,
+          "kind": "missing",
+          "missing": [
+            "--verbose"
+          ],
+          "added": []
+        },
+        {
+          "location": 3494,
+          "form": null,
+          "kind": "added",
+          "missing": [],
+          "added": [
+            "--heads",
+            "--tags"
+          ]
+        },
+        {
+          "location": 3498,
+          "form": null,
+          "kind": "missing",
+          "missing": [
+            "--cone",
+            "--no-cone"
+          ],
+          "added": []
+        },
+        {
+          "location": 4849,
+          "form": null,
+          "kind": "missing",
+          "missing": [
+            "--no-src",
+            "--src"
+          ],
+          "added": []
+        }
+      ]
+    },
+    {
+      "project": "git",
+      "locale": "is",
+      "sha256": "136a545344034f3424bbb1e76312c244086eb11e6408f49e9f974989c7d82c1d",
+      "checked": 14,
+      "withOptions": 0,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "git",
+      "locale": "it",
+      "sha256": "fa3c22e9091593315245674fa20ca443ab3d16f43c5620c69247750ca3be7740",
+      "checked": 5107,
+      "withOptions": 532,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 24
+      },
+      "changes": []
+    },
+    {
+      "project": "git",
+      "locale": "ko",
+      "sha256": "ba1fde78a54b6a7af39994c0de23bd8cf801b191e7149a1675dfe047eba07d5f",
+      "checked": 3621,
+      "withOptions": 361,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 15
+      },
+      "changes": []
+    },
+    {
+      "project": "git",
+      "locale": "pl",
+      "sha256": "a89f3e388634c4eb1ada1c9c0c367a35f2cad98be28abb7b8cc1b889d6585d77",
+      "checked": 5386,
+      "withOptions": 569,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 33
+      },
+      "changes": []
+    },
+    {
+      "project": "git",
+      "locale": "pt_PT",
+      "sha256": "89c7efdd1dd26bb7d2828cdea3d48d452cc45e3f51badf69755917c075e92d5b",
+      "checked": 4440,
+      "withOptions": 391,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 25
+      },
+      "changes": []
+    },
+    {
+      "project": "git",
+      "locale": "ru",
+      "sha256": "50f92c793e1ba82a2e26fd788009d578569df5f92b1f979bac1d16fef0c45400",
+      "checked": 3275,
+      "withOptions": 228,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 16
+      },
+      "changes": []
+    },
+    {
+      "project": "git",
+      "locale": "sv",
+      "sha256": "d7f60fe100ab18362378e54c69d97fac2f08bde398aa8fb540d61d405adec16f",
+      "checked": 5890,
+      "withOptions": 557,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 58
+      },
+      "changes": [
+        {
+          "location": 3345,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--tags"
+          ],
+          "added": [
+            "--tag"
+          ]
+        },
+        {
+          "location": 3520,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--quiet"
+          ],
+          "added": [
+            "--quitet"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "git",
+      "locale": "tr",
+      "sha256": "09a759f0fd9b3c8e3b830ee17648be1f2a73b6d9d84bbf1f3bc07012b06f7cba",
+      "checked": 5891,
+      "withOptions": 557,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 58
+      },
+      "changes": []
+    },
+    {
+      "project": "git",
+      "locale": "uk",
+      "sha256": "bd7ac31b2d522355d5d07558bebb4c5a3af51862c34fa5f6ee1d2cc9733b61a9",
+      "checked": 5928,
+      "withOptions": 551,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 56
+      },
+      "changes": [
+        {
+          "location": 3522,
+          "form": null,
+          "kind": "glyph",
+          "missing": [
+            "--verbose"
+          ],
+          "added": []
+        }
+      ]
+    },
+    {
+      "project": "git",
+      "locale": "vi",
+      "sha256": "dd3bc90fb6fa771a201fcc403156f4d44c3fce1d51231125bf65b1fc5d0b8abb",
+      "checked": 5815,
+      "withOptions": 557,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 58
+      },
+      "changes": []
+    },
+    {
+      "project": "git",
+      "locale": "zh_CN",
+      "sha256": "4f3e0607f0d30147548ea8a2a53b3ef1ba0c919733aa5068aee6ad9b5763411a",
+      "checked": 5891,
+      "withOptions": 557,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 58
+      },
+      "changes": []
+    },
+    {
+      "project": "git",
+      "locale": "zh_TW",
+      "sha256": "870f2b58b7845b6543a3fb9c68653b229ffc1652fabe4f86d8c35263a7c338d0",
+      "checked": 5815,
+      "withOptions": 557,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 58
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "bg",
+      "sha256": "7fca8b891af0d30d65c533718459de3585a1e1a70ca0293d81daaf285d34e369",
+      "checked": 231,
+      "withOptions": 3,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "ca",
+      "sha256": "c85a860b899090048436eb89cbd09ce9c03ec6c25d866f571bbbb4ca43a7c635",
+      "checked": 660,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "cs",
+      "sha256": "29b04e6b04e3cf0e30f5c06e366832b252b6b261b45c639b5096c0055a436cf8",
+      "checked": 672,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "da",
+      "sha256": "e38febf0897d35b86f2ef8415fa7b6e0bf7ae9638efd8ddf54a9cea00ea8a4ee",
+      "checked": 639,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "de",
+      "sha256": "026e4403b1407653bcfb0dc64004e43b6c2a8bc5a7c2e955ec3df8cbb63bddbc",
+      "checked": 660,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "es",
+      "sha256": "9a2399bf9326abadbe76d15462123280c8d78e7a4ddb9ba8baf1e91c3e1990ee",
+      "checked": 660,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "fi",
+      "sha256": "9e90b1801f32987fdf654cffbe28bde5bb11578c59cacbb2161982bf322c6980",
+      "checked": 457,
+      "withOptions": 10,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "fr",
+      "sha256": "455ec6e4bd572fcfa5300fb9dc278e88f7e1d772cf4de6f3477f47b1636f3bb2",
+      "checked": 660,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "hr",
+      "sha256": "94ffb89ef32760f738defbe84b3471130aedbf24c6f50e03f47cc5a362e70756",
+      "checked": 672,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 41,
+          "form": null,
+          "kind": "missing",
+          "missing": [
+            "--fill"
+          ],
+          "added": []
+        }
+      ]
+    },
+    {
+      "project": "nano",
+      "locale": "hu",
+      "sha256": "67fa83873c47d3c4782d42b3ab69893931644a910b123cc18da92bfada9e242c",
+      "checked": 414,
+      "withOptions": 4,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 193,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--multibuffer"
+          ],
+          "added": [
+            "--multipuffer"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "nano",
+      "locale": "id",
+      "sha256": "e81c59a355adbe1edd72bc6ad4db4eef71767a965ae0a4e1c9badb25ef683663",
+      "checked": 648,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "is",
+      "sha256": "449fa7c0b69f23cb3556307e695f9eea872d841ba9e96b4e610cbd9ad3356f50",
+      "checked": 457,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "it",
+      "sha256": "e10094a2267c156f32c0411214c418cbd059857c0daa2637bff36913031b7a3e",
+      "checked": 658,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "ja",
+      "sha256": "7a6bc60b5fa7f0aea66c0e96e99e9ea5ba2dfa40349d4b18bdf7a67a767ee268",
+      "checked": 648,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "ka",
+      "sha256": "df6fb984f6143b5403a4a08e9ae133ae8bfdb7f99f358661e526f39fd098551a",
+      "checked": 240,
+      "withOptions": 0,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "ko",
+      "sha256": "446021768a1bb45c76ce4f2da01d1b643e6b729b83d6ba998adebc391102c179",
+      "checked": 648,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "ms",
+      "sha256": "60e1f122ea4d17487d4cdb5d59d0daa28edc698a75089d8aa3408160e2d13579",
+      "checked": 517,
+      "withOptions": 12,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 449,
+          "form": null,
+          "kind": "added",
+          "missing": [],
+          "added": [
+            "--help"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "nano",
+      "locale": "nb",
+      "sha256": "77c1a2077e6e03ebe4f531af5d1ffd0593b4e6a86b16acf4ff7144852abd1812",
+      "checked": 660,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 43,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--operatingdir"
+          ],
+          "added": [
+            "--operatiingdir"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "nano",
+      "locale": "nl",
+      "sha256": "e40954006733abe0331cee13129eb1e0048f7e4e402e2eb95011e41e28e54710",
+      "checked": 660,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "pl",
+      "sha256": "5121f7833a48396ccc1b1d768a011185dd7bfbec4b249ccdd76bc91663da6550",
+      "checked": 672,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "pt",
+      "sha256": "61ce555034306f990c59e58d650f847eb4a2087ae347f4728230301ef433caeb",
+      "checked": 660,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "pt_BR",
+      "sha256": "82e7966efbc82b0be9374ea3df9b7697a87d93d06edcab239bff8095b2f50190",
+      "checked": 660,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "ro",
+      "sha256": "89a38719cf1c5cee0b67d9e64e3a2496ea293ee0c229fe15c77583bc7e0bd544",
+      "checked": 672,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 293,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--multibuffer"
+          ],
+          "added": [
+            "--multibufer"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "nano",
+      "locale": "ru",
+      "sha256": "59e67eab6a59c1b24ab6d66acc4aae7ee89e9b43fe0fbd25a676e05aabcd97bf",
+      "checked": 627,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "sk",
+      "sha256": "36fdf8007e855bd837431dab24c84fa9485b12a61b85c42d0850c25a978af399",
+      "checked": 672,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "sl",
+      "sha256": "4244a9e3864fa3a205e6a6282088f1004c6967bfe7369542637952f8012b10a9",
+      "checked": 286,
+      "withOptions": 3,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "sq",
+      "sha256": "2b96ac94d4c39a8a9d898621390670305b392742bc6341ba88a09e4298f199be",
+      "checked": 645,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "sr",
+      "sha256": "c59d005e42288ba10690eec10bd3db5b0ff76340e134fda128424ef3017b35e6",
+      "checked": 666,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "sv",
+      "sha256": "25dcf0773571894235c3ada21c0b7efeb1c1f25693c9402df0280ed64ceee493",
+      "checked": 660,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 41,
+          "form": null,
+          "kind": "missing",
+          "missing": [
+            "--fill"
+          ],
+          "added": []
+        }
+      ]
+    },
+    {
+      "project": "nano",
+      "locale": "tr",
+      "sha256": "122e5352f05ac2aee214a4a7ae0914dc1c277a2de8bde3da607bacdeb9bad63f",
+      "checked": 627,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "uk",
+      "sha256": "1bb95a9f4a3644d65ed6f8de179483cb1aa22bf4c552291dab96061322356846",
+      "checked": 672,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 293,
+          "form": null,
+          "kind": "missing",
+          "missing": [
+            "--multibuffer"
+          ],
+          "added": []
+        }
+      ]
+    },
+    {
+      "project": "nano",
+      "locale": "vi",
+      "sha256": "9ae5b6b8b60cbaadd802439b76eab8df54e4da56126dedbe7626a227309a2721",
+      "checked": 636,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "zh_CN",
+      "sha256": "bea8d35c932fb61980e2c07b8bd49ec45548be3183c6b49ea28b3ea5d8e0028b",
+      "checked": 648,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "nano",
+      "locale": "zh_TW",
+      "sha256": "cc1ef16624b3033c9dd8aea80ac9e81619c87c89fdba1a297104af35101fbeda",
+      "checked": 642,
+      "withOptions": 11,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "wget",
+      "locale": "bg",
+      "sha256": "3f4c71a2cfbd6d3fd6b8efa251516437ea9f70fb4e2b778d9f21f3210496f63c",
+      "checked": 93,
+      "withOptions": 1,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "wget",
+      "locale": "ca",
+      "sha256": "eae814be87ecc5adc977cc66b55771916c87df12c999ff22e38c4f49538ed01f",
+      "checked": 313,
+      "withOptions": 24,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 18,
+          "form": null,
+          "kind": "missing",
+          "missing": [
+            "--continue"
+          ],
+          "added": []
+        },
+        {
+          "location": 85,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--no-clobber"
+          ],
+          "added": [
+            "--no-clober"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "cs",
+      "sha256": "9c199f680898ffff0c55667c056f51a0fe449ac91b5562da1338225d20d13037",
+      "checked": 603,
+      "withOptions": 191,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "wget",
+      "locale": "da",
+      "sha256": "bd011312101c806301bd17ec234889d9ffdccd2f2e80f8f0a419998a091eb600",
+      "checked": 601,
+      "withOptions": 191,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "wget",
+      "locale": "de",
+      "sha256": "4c7726d0397a6fda4c6788098b83e5b01826227e9afd85bd63a7028567353691",
+      "checked": 601,
+      "withOptions": 191,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 10,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--backups"
+          ],
+          "added": [
+            "--backup"
+          ]
+        },
+        {
+          "location": 12,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--bind-dns-address"
+          ],
+          "added": [
+            "--bind-address"
+          ]
+        },
+        {
+          "location": 45,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--http-password"
+          ],
+          "added": [
+            "--http-passwd"
+          ]
+        },
+        {
+          "location": 90,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--proxy-password"
+          ],
+          "added": [
+            "--proxy-passwd"
+          ]
+        },
+        {
+          "location": 141,
+          "form": null,
+          "kind": "added",
+          "missing": [],
+          "added": [
+            "--recursive"
+          ]
+        },
+        {
+          "location": 252,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--convert-file-only",
+            "--convert-links"
+          ],
+          "added": [
+            "--convert-files-only",
+            "--covert-links"
+          ]
+        },
+        {
+          "location": 569,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--post-data",
+            "--post-file"
+          ],
+          "added": [
+            "--ask-password",
+            "--password"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "el",
+      "sha256": "d22041b6680cb43805c1448bfd7e8a5c76aebca8f0c03bf015df0e47a94b3e06",
+      "checked": 93,
+      "withOptions": 1,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "wget",
+      "locale": "es",
+      "sha256": "55c3f3c86f0c59bd83337c1bca2c0953c04dd6540b64ccf8dee6e0327a6a8ea4",
+      "checked": 601,
+      "withOptions": 191,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 51,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--input-metalink"
+          ],
+          "added": [
+            "--metalink-file"
+          ]
+        },
+        {
+          "location": 67,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--no-hsts"
+          ],
+          "added": [
+            "--no-cache"
+          ]
+        },
+        {
+          "location": 224,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--execute"
+          ],
+          "added": [
+            "--ejecute"
+          ]
+        },
+        {
+          "location": 551,
+          "form": null,
+          "kind": "missing",
+          "missing": [
+            "--start-pos"
+          ],
+          "added": []
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "et",
+      "sha256": "9b47a5535a9b210bb2c2a6217d7e35a2aa5a7c3ca33e2e9742af68e2b8861279",
+      "checked": 601,
+      "withOptions": 191,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 87,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--private-key"
+          ],
+          "added": [
+            "--privare-key"
+          ]
+        },
+        {
+          "location": 90,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--proxy-password"
+          ],
+          "added": [
+            "--proxy-passwd"
+          ]
+        },
+        {
+          "location": 110,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--show-progress"
+          ],
+          "added": [
+            "--progress"
+          ]
+        },
+        {
+          "location": 170,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--no-verbose"
+          ],
+          "added": [
+            "--non-verbose"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "fi",
+      "sha256": "71624d14dbfd212939eec632711e707f2c842830199e660114f68ddf328fae96",
+      "checked": 523,
+      "withOptions": 156,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 7,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--ask-password"
+          ],
+          "added": [
+            "--password"
+          ]
+        },
+        {
+          "location": 33,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--http-password"
+          ],
+          "added": [
+            "--http-passwd"
+          ]
+        },
+        {
+          "location": 39,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--input-metalink"
+          ],
+          "added": [
+            "--metalink-file"
+          ]
+        },
+        {
+          "location": 48,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--no-config"
+          ],
+          "added": [
+            "--no-cookies"
+          ]
+        },
+        {
+          "location": 69,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--proxy-password"
+          ],
+          "added": [
+            "--proxy-passwd"
+          ]
+        },
+        {
+          "location": 278,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--debug"
+          ],
+          "added": [
+            "--debug-lippu"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "fr",
+      "sha256": "0ee1daaecaa007ac3b8b5128fde99f692fb768ead016754d8c18960c1812641c",
+      "checked": 596,
+      "withOptions": 190,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 261,
+          "form": null,
+          "kind": "added",
+          "missing": [],
+          "added": [
+            "--convert-links-only"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "hr",
+      "sha256": "66476d1dac4bd09e37f3b3691134a5d4479f403d5a1fabea3ca871a611a0365d",
+      "checked": 603,
+      "withOptions": 191,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 12,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--bind-dns-address"
+          ],
+          "added": [
+            "--bind-address"
+          ]
+        },
+        {
+          "location": 19,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--secure-protocol"
+          ],
+          "added": [
+            "--secure-procol"
+          ]
+        },
+        {
+          "location": 69,
+          "form": null,
+          "kind": "added",
+          "missing": [],
+          "added": [
+            "--timestamping"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "hu",
+      "sha256": "ad52b500d60824c93d4ab31c6687fd123ee610b7b76f846c0bc0a9ef8f22b0ec",
+      "checked": 596,
+      "withOptions": 190,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "wget",
+      "locale": "id",
+      "sha256": "ff49873e3d10f7241e45d6a3ab34c2215ea4df41bb4aab472513fc13a06d8137",
+      "checked": 599,
+      "withOptions": 191,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 14,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--body-file"
+          ],
+          "added": [
+            "--body-berkas"
+          ]
+        },
+        {
+          "location": 26,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--crl-file"
+          ],
+          "added": [
+            "--ca-certificate"
+          ]
+        },
+        {
+          "location": 63,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--no-config"
+          ],
+          "added": [
+            "--no-cookies"
+          ]
+        },
+        {
+          "location": 82,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--post-file"
+          ],
+          "added": [
+            "--post-berkas"
+          ]
+        },
+        {
+          "location": 252,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--convert-file-only"
+          ],
+          "added": [
+            "--convert-berkas-only"
+          ]
+        },
+        {
+          "location": 262,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--convert-file-only"
+          ],
+          "added": [
+            "--convert-berkas-only"
+          ]
+        },
+        {
+          "location": 280,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--convert-file-only"
+          ],
+          "added": [
+            "--convert-berkas-only"
+          ]
+        },
+        {
+          "location": 318,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--random-file"
+          ],
+          "added": [
+            "--random-berkas"
+          ]
+        },
+        {
+          "location": 556,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--random-file"
+          ],
+          "added": [
+            "--random-berkas"
+          ]
+        },
+        {
+          "location": 568,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--body-file"
+          ],
+          "added": [
+            "--body-berkas"
+          ]
+        },
+        {
+          "location": 569,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--post-file"
+          ],
+          "added": [
+            "--post-berkas"
+          ]
+        },
+        {
+          "location": 570,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--body-file",
+            "--post-file"
+          ],
+          "added": [
+            "--body-berkas",
+            "--post-berkas"
+          ]
+        },
+        {
+          "location": 571,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--body-file"
+          ],
+          "added": [
+            "--body-berkas"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "it",
+      "sha256": "644ca7a53c3ac4dda6bb7c7cdeef2b426114a74809c1c340e37ebe7f9eea8f91",
+      "checked": 590,
+      "withOptions": 185,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 45,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--http-password"
+          ],
+          "added": [
+            "--http-passwd"
+          ]
+        },
+        {
+          "location": 51,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--input-metalink"
+          ],
+          "added": [
+            "--metalink-file"
+          ]
+        },
+        {
+          "location": 90,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--proxy-password"
+          ],
+          "added": [
+            "--proxy-passwd"
+          ]
+        },
+        {
+          "location": 257,
+          "form": null,
+          "kind": "added",
+          "missing": [],
+          "added": [
+            "--convert-links"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "ja",
+      "sha256": "bf4b1fbe3dcb3cb9ef429355978e03c18582962f1fcc753b1e6094111ac7ca72",
+      "checked": 601,
+      "withOptions": 191,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 12,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--bind-dns-address"
+          ],
+          "added": [
+            "--bind-address"
+          ]
+        },
+        {
+          "location": 105,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--retry-on-host-error"
+          ],
+          "added": [
+            "--retry-on-http-error"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "ka",
+      "sha256": "47d8cb7b81ba2eb9668150c0106cbc0e2be3b43d1619363d9db65faf8be79d26",
+      "checked": 98,
+      "withOptions": 5,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "wget",
+      "locale": "ko",
+      "sha256": "47b699ba4268e91397c49604a4b1c6722998f99546df266bc4c391ed8b56964e",
+      "checked": 599,
+      "withOptions": 191,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "wget",
+      "locale": "lt",
+      "sha256": "1357f5693e0831ed0f531ca180242a5230dd038922b5d191fcc73f5534ee1143",
+      "checked": 167,
+      "withOptions": 4,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "wget",
+      "locale": "nb",
+      "sha256": "df01d7c8096f0bf6e3b7ed8f1ede86310e32ee64293afdce5245bf609eceef85",
+      "checked": 601,
+      "withOptions": 191,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 105,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--retry-on-host-error"
+          ],
+          "added": [
+            "--retry-on-http-error"
+          ]
+        },
+        {
+          "location": 551,
+          "form": null,
+          "kind": "missing",
+          "missing": [
+            "--start-pos"
+          ],
+          "added": []
+        },
+        {
+          "location": 557,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--ask-password"
+          ],
+          "added": [
+            "--ask-passord"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "nl",
+      "sha256": "69d080ec7190b6114538a28dff9880857485605f53bb3c71941f525967255518",
+      "checked": 517,
+      "withOptions": 158,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 12,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--body-data"
+          ],
+          "added": [
+            "--body-file"
+          ]
+        },
+        {
+          "location": 35,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--http-password"
+          ],
+          "added": [
+            "--http-passwd"
+          ]
+        },
+        {
+          "location": 70,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--proxy-password"
+          ],
+          "added": [
+            "--proxy-passwd"
+          ]
+        },
+        {
+          "location": 480,
+          "form": null,
+          "kind": "added",
+          "missing": [],
+          "added": [
+            "--timestamping"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "pl",
+      "sha256": "a5c6194d53ef334a2845eb0aa43359fdecd8de3da483c7da6659cb86fceabc1e",
+      "checked": 603,
+      "withOptions": 191,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 90,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--proxy-password"
+          ],
+          "added": [
+            "--proxy-passwd"
+          ]
+        },
+        {
+          "location": 571,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--body-file"
+          ],
+          "added": [
+            "--mody-file"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "pt",
+      "sha256": "80af3cc1c52e60e9c309aac1ed759ad0a64e9aa63cd51dc9bcd696913dbf1ebf",
+      "checked": 595,
+      "withOptions": 189,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 166,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--no-directories"
+          ],
+          "added": [
+            "--no-directoriess"
+          ]
+        },
+        {
+          "location": 320,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--debug"
+          ],
+          "added": [
+            "--debug-flag"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "pt_BR",
+      "sha256": "377dddf7d3217db1bc7e0d54925c67a5f1d482c6bc7e0070a98ec9cbdfd25028",
+      "checked": 601,
+      "withOptions": 192,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 69,
+          "form": null,
+          "kind": "added",
+          "missing": [],
+          "added": [
+            "--timestamp"
+          ]
+        },
+        {
+          "location": 252,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--convert-file-only"
+          ],
+          "added": [
+            "--convert-file"
+          ]
+        },
+        {
+          "location": 559,
+          "form": null,
+          "kind": "added",
+          "missing": [],
+          "added": [
+            "--timestamp"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "ro",
+      "sha256": "b7f17951cf5d6cb51f376bd5621e398a1203ba8f9100c4574b835d5edb5fc111",
+      "checked": 603,
+      "withOptions": 191,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 568,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--body-data"
+          ],
+          "added": [
+            "--body-date"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "ru",
+      "sha256": "5aa163f4a3b949b14d149e9d486020e9262a3f4a7a2ea5b8a0facefbe17f0a77",
+      "checked": 603,
+      "withOptions": 191,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 69,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--no-if-modified-since"
+          ],
+          "added": [
+            "--no-use-server-timestamps"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "sk",
+      "sha256": "63c3a962cf2b308c9b1117554a65df21cfa35b6281939b9080f052fd31922c36",
+      "checked": 603,
+      "withOptions": 191,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 27,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--cut-dirs"
+          ],
+          "added": [
+            "--cur-dirs"
+          ]
+        },
+        {
+          "location": 47,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--https-only"
+          ],
+          "added": [
+            "--htttps-only"
+          ]
+        },
+        {
+          "location": 139,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--adjust-extension"
+          ],
+          "added": [
+            "--html-extension"
+          ]
+        },
+        {
+          "location": 262,
+          "form": null,
+          "kind": "added",
+          "missing": [],
+          "added": [
+            "--convert-links"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "sl",
+      "sha256": "7dfe5248a42b935e4240ca4bc4efcfb4e20734d65c5860af2f46a063bf86dce9",
+      "checked": 249,
+      "withOptions": 6,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "wget",
+      "locale": "sr",
+      "sha256": "42632f473a4c147785651f61e7b96629dd55dec7617b19c1f31656e83ddd6069",
+      "checked": 603,
+      "withOptions": 191,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "wget",
+      "locale": "sv",
+      "sha256": "04b44d5b033e4e99f331d2d3c921f0a6e95f702c61d5129d4a078b2d17839834",
+      "checked": 601,
+      "withOptions": 191,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": []
+    },
+    {
+      "project": "wget",
+      "locale": "tr",
+      "sha256": "c4728a5f1288b2771d14ce187f27839d8636995944f19532b19b430297d8b809",
+      "checked": 555,
+      "withOptions": 178,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 49,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--input-metalink"
+          ],
+          "added": [
+            "--metalink-file"
+          ]
+        },
+        {
+          "location": 156,
+          "form": null,
+          "kind": "missing",
+          "missing": [
+            "--no-remove-listing"
+          ],
+          "added": []
+        },
+        {
+          "location": 265,
+          "form": null,
+          "kind": "missing",
+          "missing": [
+            "--convert-file-only"
+          ],
+          "added": []
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "uk",
+      "sha256": "bdd4fd841c96a64f4241c8c21c102edfe88c1dd35103dd7d097ba7ed4b19a618",
+      "checked": 605,
+      "withOptions": 191,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 262,
+          "form": null,
+          "kind": "missing",
+          "missing": [
+            "--convert-file-only"
+          ],
+          "added": []
+        },
+        {
+          "location": 280,
+          "form": null,
+          "kind": "missing",
+          "missing": [
+            "--convert-file-only"
+          ],
+          "added": []
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "vi",
+      "sha256": "0a5ce6f5c8db834ce525d2cdcb8c4c74cca23f0b55c2c903d51858e790142233",
+      "checked": 599,
+      "withOptions": 192,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 26,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--crl-file"
+          ],
+          "added": [
+            "--ca-certificate"
+          ]
+        },
+        {
+          "location": 71,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--no-netrc"
+          ],
+          "added": [
+            "--no-config"
+          ]
+        },
+        {
+          "location": 105,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--retry-on-host-error"
+          ],
+          "added": [
+            "--retry-on-http-error"
+          ]
+        },
+        {
+          "location": 110,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--show-progress"
+          ],
+          "added": [
+            "--progress"
+          ]
+        },
+        {
+          "location": 267,
+          "form": null,
+          "kind": "added",
+          "missing": [],
+          "added": [
+            "--quiet",
+            "--verbose"
+          ]
+        },
+        {
+          "location": 524,
+          "form": null,
+          "kind": "missing",
+          "missing": [
+            "--no-check-certificate"
+          ],
+          "added": []
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "zh_CN",
+      "sha256": "aa26900bc6519ddd9f48c26a86c17dd264c56e120ec5ceeacc305eea9d05cce8",
+      "checked": 599,
+      "withOptions": 191,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 13,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--body-data"
+          ],
+          "added": [
+            "--post-data"
+          ]
+        },
+        {
+          "location": 14,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--body-file"
+          ],
+          "added": [
+            "--post-file"
+          ]
+        },
+        {
+          "location": 26,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--crl-file"
+          ],
+          "added": [
+            "--ca-certificate"
+          ]
+        },
+        {
+          "location": 63,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--no-config"
+          ],
+          "added": [
+            "--no-cookies"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "wget",
+      "locale": "zh_TW",
+      "sha256": "17a3a922f02e572ef1c36ef4c71851f7c611f4286c9eb460aa3e39d60e814d60",
+      "checked": 599,
+      "withOptions": 191,
+      "skipped": {
+        "fuzzy": 0,
+        "empty": 0,
+        "ambiguousPlural": 0,
+        "systemDependent": 0
+      },
+      "changes": [
+        {
+          "location": 87,
+          "form": null,
+          "kind": "changed",
+          "missing": [
+            "--private-key"
+          ],
+          "added": [
+            "--certificate-type"
+          ]
+        }
+      ]
+    }
+  ]
+}

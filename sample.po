@@ -1,0 +1,37 @@
+# An intentionally imperfect teaching catalog. All examples are original.
+msgid ""
+msgstr ""
+"Project-Id-Version: flagproof-demo 1\n"
+"Language: zh_CN\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: cli/help.c:14
+msgid "Preview edits with --dry-run before saving."
+msgstr "保存前，请用 --dryrun 预览改动。"
+
+#: cli/help.c:20
+msgctxt "export"
+msgid "Use --output=<file> to write a report."
+msgstr "可使用 －－output=<文件> 写入报告。"
+
+#: cli/help.c:27
+msgid "Pass --offline to skip network access."
+msgstr "跳过网络访问。"
+
+#: cli/help.c:33
+msgid "Show the summary."
+msgstr "使用 --summary 查看摘要。"
+
+#: cli/help.c:41
+msgid "Use --verbose with --log=<path>."
+msgstr "同时使用 --log=<路径> 和 --verbose。"
+
+#: cli/help.c:46
+msgid "Set --[no-]color in the terminal."
+msgstr "在终端使用 --color 或 --no-color。"
+
+#: cli/help.c:54
+msgid "Try --help for an example."
+msgid_plural "Try --help for examples."
+msgstr[0] "请用 --help 查看示例。"
